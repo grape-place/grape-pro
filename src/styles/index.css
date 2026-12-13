@@ -66,7 +66,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .format-note { display: inline-flex; gap: 8px; align-items: center; color: var(--muted); font-size: 12px; padding-bottom: 7px; }
 .format-note svg { width: 17px; height: 17px; }
 .session-list { margin-top: 29px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
-.session-row { display: grid; grid-template-columns: 46px minmax(0, 1fr) 120px 72px 114px; gap: 17px; align-items: center; min-height: 78px; padding: 15px 22px; background: #fffdfa40; }
+.session-row { display: grid; grid-template-columns: 46px minmax(0, 1fr) 170px 155px; gap: 17px; align-items: center; min-height: 88px; padding: 15px 22px; background: #fffdfa40; }
 .session-row + .session-row { border-top: 1px solid var(--line); }
 .session-icon { background: #eae2ee; color: #61337a; border-radius: 9px; width: 42px; height: 42px; display: grid; place-items: center; }
 .session-icon svg { width: 24px; height: 24px; }
@@ -74,10 +74,10 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .session-number { color: #9b8da1; font-size: 10px; font-variant-numeric: tabular-nums; }
 .session-title h3 { font-size: 14px; font-weight: 500; line-height: 1.4; }
 .session-date { font-size: 12px; border-left: 1px solid var(--line); padding-left: 22px; white-space: nowrap; }
-.session-year { color: #7b707e; font-size: 11px; margin-left: 3px; }
-.mobile-label { display: none; }
-.session-format { color: var(--muted); font-size: 12px; }
-.session-status { display: inline-flex; justify-content: center; border: 1px solid #ded5e3; border-radius: 30px; padding: 7px 12px; color: #745780; font-size: 10px; white-space: nowrap; }
+.session-time { display: block; color: var(--muted); font-size: 11px; margin-top: 6px; }
+.session-booking { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 12px; border-radius: 6px; background: var(--ink); color: white; font-size: 11px; white-space: nowrap; }
+.session-booking svg { width: 16px; height: 16px; }
+.session-booking:hover { background: #6b3080; }
 .schedule-note { margin-top: 16px; font-size: 11px; line-height: 1.6; color: #786c7c; }
 .how-section { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .steps-grid { margin-top: 37px; gap: 0; }
@@ -125,12 +125,10 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   .hero h1 { letter-spacing: -3px; }
   .hero-intro { max-width: 580px; }
   .hero-description { max-width: 520px; }
-  .session-row { grid-template-columns: 42px minmax(0, 1fr) 105px 100px; gap: 13px; padding-inline: 16px; }
-  .session-format { display: none; }
+  .session-row { grid-template-columns: 42px minmax(0, 1fr) 145px 145px; gap: 13px; padding-inline: 16px; }
   .session-number { display: none; }
   .session-date { padding-left: 16px; }
   .session-title h3 { font-size: 13px; }
-  .session-status { font-size: 10px; padding-inline: 8px; }
   .hosts-grid { gap: 30px; }
   .host-profile { gap: 20px; }
   .host-photo { flex-basis: 140px; }
@@ -163,14 +161,13 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   .format-note { display: none; }
   .section-description { font-size: 13px; max-width: 320px; margin-top: 14px; }
   .session-list { margin-top: 24px; }
-  .session-row { grid-template-columns: 38px minmax(0, 1fr) auto; gap: 11px; padding: 19px 14px; }
+  .session-row { grid-template-columns: 38px minmax(0, 1fr); gap: 11px; padding: 19px 14px; }
   .session-icon { width: 36px; height: 36px; border-radius: 8px; grid-row: 1 / 3; }
   .session-icon svg { width: 22px; height: 22px; }
-  .session-title { grid-column: 2 / 4; align-self: end; }
+  .session-title { grid-column: 2; align-self: end; }
   .session-title h3 { font-size: 13px; line-height: 1.5; }
   .session-date { border: 0; padding: 0; grid-column: 2; font-size: 10px; color: var(--muted); }
-  .session-year { font-size: 10px; }
-  .session-status { grid-column: 3; padding: 4px 9px; font-size: 9px; }
+  .session-booking { grid-column: 2; justify-self: start; }
   .schedule-note { font-size: 10px; margin-top: 14px; max-width: 390px; }
   .steps-grid { margin-top: 30px; }
   .step { padding: 24px 0; display: grid; grid-template-columns: 44px 1fr; column-gap: 17px; }
